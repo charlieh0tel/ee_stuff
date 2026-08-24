@@ -86,7 +86,12 @@ Figure~\ref{fig:regimes} shows all four regimes for a 1N4148; its higher idealit
 
 \begin{figure}[H]
 \centering
+% Build the black-and-white print variant with: make diode_not_squarelaw_newsletter_bw.pdf
+\ifdefined\BWPRINT
+\includegraphics[width=0.95\linewidth]{regimes_figure_newsletter_bw.pdf}
+\else
 \includegraphics[width=0.95\linewidth]{regimes_figure_newsletter.pdf}
+\fi
 \caption{Operating regimes of a Si p--n signal diode (1N4148, $n=1.85$, bias current $\approx \SI{100}{\micro\ampere}$) vs.\ signal amplitude on a logarithmic axis.
 The square-law range spans about a decade and a half; the two regimes above it are not square-law.}
 \label{fig:regimes}

@@ -7,6 +7,7 @@
 """
 Generate regime-boundary figure for diode small-signal notes.
 Produces a technical version (default) and a simplified newsletter version (--newsletter).
+--bw renders a grayscale/hatched variant safe for black-and-white printing.
 """
 
 import argparse
@@ -53,7 +54,9 @@ class Diode:
         return 4 * self.n * self.VT
 
 
-def make_figure(newsletter=False):
+def make_figure(newsletter=False, bw=False):
+    curve_color = "black" if bw else "#1f4e79"
+    accent = "black" if bw else "#c0392b"
     diode = Diode(
         name="1N4148",
         description="Si p--n signal diode",
@@ -91,22 +94,30 @@ def make_figure(newsletter=False):
         ax1.semilogy(
             V,
             I_abs,
-            color="#1f4e79",
+            color=curve_color,
             linewidth=1.6,
             label=r"$I_{\mathrm{D}} = I_{\mathrm{S}}(\mathrm{e}^{V_{\mathrm{D}}/nV_{\mathrm{T}}} - 1)$",
         )
-        ax1.plot(diode.VQ, diode.IQ, "o", color="#c0392b", markersize=7, zorder=5)
+        ax1.plot(
+            diode.VQ,
+            diode.IQ,
+            "o",
+            markerfacecolor="white" if bw else accent,
+            markeredgecolor=accent,
+            markersize=7,
+            zorder=5,
+        )
         ax1.annotate(
             rf"Q: $V_{{\mathrm{{Q}}}}={diode.VQ}$ V, $I_{{\mathrm{{Q}}}}\approx 100\ \mu$A",
             xy=(diode.VQ, diode.IQ),
             xytext=(diode.VQ - 0.35, diode.IQ * 50),
-            arrowprops={"arrowstyle": "->", "color": "#c0392b", "lw": 0.8},
+            arrowprops={"arrowstyle": "->", "color": accent, "lw": 0.8},
             fontsize=9,
-            color="#c0392b",
+            color=accent,
             bbox={
                 "boxstyle": "round,pad=0.3",
                 "fc": "white",
-                "ec": "#c0392b",
+                "ec": accent,
                 "alpha": 0.95,
                 "lw": 0.6,
             },
@@ -121,7 +132,13 @@ def make_figure(newsletter=False):
             ha="left",
             va="bottom",
         )
-        ax1.axvline(diode.VQ, color="#c0392b", linestyle="--", linewidth=0.7, alpha=0.4)
+        ax1.axvline(
+            diode.VQ,
+            color="0.4" if bw else accent,
+            linestyle="--",
+            linewidth=0.7,
+            alpha=1.0 if bw else 0.4,
+        )
         ax1.axvspan(-0.15, diode.v_4nvt, color="gray", alpha=0.08)
         ax1.text(
             -0.05,
@@ -188,8 +205,29 @@ def make_figure(newsletter=False):
             (diode.v_interm, 2.0, "#c0392b", 0.40, "Full-Shockley /\nrectifying"),
         ]
 
-    for v_start, v_end, color, alpha, label in regions:
-        ax2.axvspan(v_start, v_end, ymin=y_lo, ymax=y_hi, color=color, alpha=alpha)
+    # Print-safe styles for --bw: gray level plus hatching, no transparency,
+    # so the four bands stay distinct on a mono laser or photocopier.
+    bw_styles = [
+        {"facecolor": "white", "hatch": None},
+        {"facecolor": "0.85", "hatch": None},
+        {"facecolor": "white", "hatch": "///"},
+        {"facecolor": "0.55", "hatch": None},
+    ]
+
+    for (v_start, v_end, color, alpha, label), bw_style in zip(regions, bw_styles):
+        if bw:
+            ax2.axvspan(
+                v_start,
+                v_end,
+                ymin=y_lo,
+                ymax=y_hi,
+                facecolor=bw_style["facecolor"],
+                hatch=bw_style["hatch"],
+                edgecolor="black",
+                linewidth=0.6,
+            )
+        else:
+            ax2.axvspan(v_start, v_end, ymin=y_lo, ymax=y_hi, color=color, alpha=alpha)
         ax2.text(
             np.sqrt(v_start * v_end),
             0.82,
@@ -243,8 +281,9 @@ def make_figure(newsletter=False):
     for spine in ["top", "right", "left"]:
         ax2.spines[spine].set_visible(False)
 
-    output = "regimes_figure_newsletter.pdf" if newsletter else "regimes_figure.pdf"
-    plt.savefig(output, format="pdf", bbox_inches="tight")
+    suffix = "_bw" if bw else ""
+    base = "regimes_figure_newsletter" if newsletter else "regimes_figure"
+    plt.savefig(f"{base}{suffix}.pdf", format="pdf", bbox_inches="tight")
 
 
 if __name__ == "__main__":
@@ -254,5 +293,10 @@ if __name__ == "__main__":
         action="store_true",
         help="Generate simplified newsletter version",
     )
+    parser.add_argument(
+        "--bw",
+        action="store_true",
+        help="Grayscale/hatched variant for black-and-white printing",
+    )
     args = parser.parse_args()
-    make_figure(newsletter=args.newsletter)
+    make_figure(newsletter=args.newsletter, bw=args.bw)
