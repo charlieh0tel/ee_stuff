@@ -11,3 +11,7 @@ clone; the boards find their custom 3D models through it.
 
 The calculators, derivations and instrument tools that used to live here
 are in [ee-calcs](https://github.com/charlieh0tel/ee-calcs).
+
+## Projects with their own repos
+
+- [trailer_ac_box](https://github.com/charlieh0tel/trailer_ac_box)
