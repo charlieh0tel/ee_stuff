@@ -219,7 +219,7 @@
       (net 17 "Board_0-GND") (pinfunction "A1") (pintype "passive") (tstamp 3fa9edc2-9fbb-43b5-b42c-e2e44b077acf))
     (pad "2" smd rect (at 0.42 0) (size 0.36 0.25) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 9 "Board_0-/S_IN") (pinfunction "A2") (pintype "passive") (tstamp b70d6b3f-6f1d-4320-ad47-e49881abf53e))
-    (model "${KICAD6_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -279,7 +279,7 @@
       (net 32 "Board_1-/ANT") (pintype "passive") (tstamp 300b89c7-8f75-4f52-826c-da0b91b79d41))
     (pad "2" smd roundrect (at 0.48 0) (size 0.56 0.62) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 34 "Board_1-/RET") (pintype "passive") (tstamp 827377c4-b50d-4bf3-8ce0-a5283df8a360))
-    (model "${KICAD6_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -339,7 +339,7 @@
       (net 5 "Board_0-/N_SW") (pinfunction "1") (pintype "passive") (tstamp a24665dd-f547-4b22-bca9-e623facf4851))
     (pad "2" smd roundrect locked (at 1.25 0 180) (size 1.3 2.54) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.2)
       (net 19 "Board_0-Net-(C5-Pad1)") (pinfunction "2") (pintype "passive") (tstamp e50f3aa8-ce7d-480b-8970-ce974ebb6ef9))
-    (model "${KICAD6_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_1008_2520Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_1008_2520Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -459,7 +459,7 @@
       (net 17 "Board_0-GND") (pinfunction "A1") (pintype "passive") (tstamp 73ab14e9-397f-49ba-a215-d4e47b9667d7))
     (pad "2" smd rect (at 0.42 0 180) (size 0.36 0.25) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 4 "Board_0-/N_IN") (pinfunction "A2") (pintype "passive") (tstamp 4e1c6558-3ba9-4882-a41c-13ffc0e34b24))
-    (model "${KICAD6_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -585,7 +585,7 @@
       (net 34 "Board_1-/RET") (pinfunction "K") (pintype "passive") (tstamp 2505187e-6a6a-4c27-b0a2-cb7321726f03))
     (pad "2" smd rect (at 0.7 0 180) (size 0.6 0.7) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 33 "Board_1-/OUT") (pinfunction "A") (pintype "passive") (tstamp 45ea432e-8cf4-4b25-835b-a1b516a12e91))
-    (model "${KICAD6_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-523.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-523.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -689,7 +689,7 @@
       (net 31 "Board_0-/RET") (pinfunction "1") (pintype "passive") (tstamp 08a03179-60cb-4b66-9852-5b6b7fc2360d))
     (pad "2" smd roundrect (at 1.25 0 270) (size 1.3 2.54) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.2)
       (net 17 "Board_0-GND") (pinfunction "2") (pintype "passive") (tstamp cc5c0f33-515a-428d-95f7-9a077b968e2f))
-    (model "${KICAD6_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_1008_2520Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_1008_2520Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -831,7 +831,7 @@
       (net 21 "Board_0-Net-(C7-Pad1)") (pintype "passive") (tstamp 6c1474f6-d415-4c7b-8b59-fc1f9a710de3))
     (pad "2" smd roundrect (at 0.9125 0) (size 0.975 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 27 "Board_0-S_BIAS") (pintype "passive") (tstamp ed9c6735-a258-49b1-8520-ac27227c4247))
-    (model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -921,7 +921,7 @@
       (net 21 "Board_0-Net-(C7-Pad1)") (pintype "passive") (tstamp fa0658a8-b566-42fd-96ec-033831ff4d14))
     (pad "2" smd roundrect locked (at 0.775 0) (size 0.9 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 17 "Board_0-GND") (pintype "passive") (tstamp 4371cedd-a894-45a7-8f2e-b664b567a667))
-    (model "${KICAD6_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -1221,7 +1221,7 @@
       (net 9 "Board_0-/S_IN") (pintype "passive") (tstamp 14e5ac74-9e6a-429c-a85f-3f85c24f6634))
     (pad "2" smd roundrect (at 0.825 0) (size 0.8 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 17 "Board_0-GND") (pintype "passive") (tstamp 7db1c116-53cc-43a8-9a9d-fcc8da2afbb1))
-    (model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -1559,7 +1559,7 @@
       (net 17 "Board_0-GND") (pinfunction "A1") (pintype "passive") (tstamp 4bb5736a-d22c-47e8-a09f-02490b2d7b1d))
     (pad "2" smd rect (at 0.42 0 90) (size 0.36 0.25) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 1 "Board_0-/E_IN") (pinfunction "A2") (pintype "passive") (tstamp fdf1b3e7-069e-4f76-9d87-caaeb7d55ad9))
-    (model "${KICAD6_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -1649,7 +1649,7 @@
       (net 12 "Board_0-/TUNE") (pinfunction "1") (pintype "passive") (tstamp 4c3becc9-79e1-4d4a-a3fd-a6e8750302a2))
     (pad "2" smd roundrect (at 0.5725 0 315) (size 0.765 0.64) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 7 "Board_0-/RF_OUT") (pinfunction "2") (pintype "passive") (tstamp 188ae16b-4163-436c-8af9-1112c99f2627))
-    (model "${KICAD6_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0402_1005Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0402_1005Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -1786,7 +1786,7 @@
       (net 28 "Board_0-W_BIAS") (pintype "passive") (tstamp 7b448334-a672-4f67-8bb7-9dc7daa7fefe))
     (pad "2" smd roundrect (at 0.7875 0) (size 0.875 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 26 "Board_0-Net-(FB4-Pad2)") (pintype "passive") (tstamp a73753d8-f00b-4be9-a8c8-167668e414ea))
-    (model "${KICAD6_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0603_1608Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0603_1608Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -1906,7 +1906,7 @@
       (net 40 "Board_3-/ANT") (pintype "passive") (tstamp f32e035f-c056-4078-824b-11a5b53362c3))
     (pad "2" smd roundrect (at 0.48 0) (size 0.56 0.62) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 42 "Board_3-/RET") (pintype "passive") (tstamp af3cb8d4-60cc-4ee1-851b-6e6044827d35))
-    (model "${KICAD6_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -2013,7 +2013,7 @@
       (net 16 "Board_0-E_BIAS") (pintype "passive") (tstamp e6de03b0-04a7-49d0-b345-b86e80b226d9))
     (pad "2" smd roundrect (at 0.7875 0) (size 0.875 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 24 "Board_0-Net-(FB2-Pad2)") (pintype "passive") (tstamp fabcdf52-b758-43bb-a760-cb0bfaea8957))
-    (model "${KICAD6_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0603_1608Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0603_1608Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -2080,7 +2080,7 @@
       (net 1 "Board_0-/E_IN") (pinfunction "K") (pintype "passive") (tstamp 8476e5bc-bf12-41f5-9358-6f231878f6db))
     (pad "2" smd rect locked (at 0.7 0) (size 0.6 0.7) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 2 "Board_0-/E_SW") (pinfunction "A") (pintype "passive") (tstamp 52cf6701-e0f8-4481-827c-0fbd4e9bec67))
-    (model "${KICAD6_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-523.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-523.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -2177,7 +2177,7 @@
       (net 9 "Board_0-/S_IN") (pinfunction "K") (pintype "passive") (tstamp ebca813b-d03c-4d15-a46c-a958b096aefa))
     (pad "2" smd rect locked (at 0.7 0 270) (size 0.6 0.7) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 10 "Board_0-/S_SW") (pinfunction "A") (pintype "passive") (tstamp 0db1eaf5-5010-44fc-a4d5-224d3d02536a))
-    (model "${KICAD6_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-523.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-523.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -2299,7 +2299,7 @@
       (net 17 "Board_0-GND") (pinfunction "A1") (pintype "passive") (tstamp 720c67b8-4657-41ae-ae43-c8da408b5d9e))
     (pad "2" smd rect (at 0.42 0 270) (size 0.36 0.25) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 13 "Board_0-/W_IN") (pinfunction "A2") (pintype "passive") (tstamp 76cec44e-1374-41e1-9e39-24281d608b83))
-    (model "${KICAD6_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -2554,7 +2554,7 @@
       (net 5 "Board_0-/N_SW") (pintype "passive") (tstamp 30470147-1c1c-474c-b510-0051dbe7652d))
     (pad "2" smd roundrect locked (at 0.775 0 270) (size 0.9 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 6 "Board_0-/N_SW_DCB") (pintype "passive") (tstamp c1212456-d2b9-440c-9946-508c16588497))
-    (model "${KICAD6_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -2614,7 +2614,7 @@
       (net 7 "Board_0-/RF_OUT") (pintype "passive") (tstamp e2482bc1-8d09-4ceb-8e49-1d592e89906a))
     (pad "2" smd roundrect (at 0.825 0 270) (size 0.8 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 17 "Board_0-GND") (pintype "passive") (tstamp af062573-b97b-4aa1-bea6-0733ff8c3373))
-    (model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -2711,7 +2711,7 @@
       (net 13 "Board_0-/W_IN") (pinfunction "K") (pintype "passive") (tstamp 8080663a-b368-479b-b0c0-c970c95c620f))
     (pad "2" smd rect locked (at 0.7 0 180) (size 0.6 0.7) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 14 "Board_0-/W_SW") (pinfunction "A") (pintype "passive") (tstamp e4e15119-ae70-490d-80a8-8a2039342a2a))
-    (model "${KICAD6_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-523.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-523.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -3013,7 +3013,7 @@
       (net 20 "Board_0-Net-(C6-Pad1)") (pintype "passive") (tstamp 036afffe-cbbf-4ead-9c0c-ea4c435dd04c))
     (pad "2" smd roundrect (at 0.9125 0) (size 0.975 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 16 "Board_0-E_BIAS") (pintype "passive") (tstamp 59ed5280-2b07-4e66-a7e0-df21615d622c))
-    (model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -3405,7 +3405,7 @@
       (net 17 "Board_0-GND") (pinfunction "A1") (pintype "passive") (tstamp 6f402055-a193-42b8-8581-7045ce311d58))
     (pad "2" smd rect (at 0.42 0 270) (size 0.36 0.25) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 7 "Board_0-/RF_OUT") (pinfunction "A2") (pintype "passive") (tstamp 34722f08-68eb-4fa8-be92-8cde264bcea3))
-    (model "${KICAD6_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -3561,7 +3561,7 @@
       (net 35 "Board_1-GND") (pinfunction "A1") (pintype "passive") (tstamp 372d2e9b-9ec7-4f29-9415-1ef425072f4d))
     (pad "2" smd rect (at 0.42 0 270) (size 0.36 0.25) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 32 "Board_1-/ANT") (pinfunction "A2") (pintype "passive") (tstamp f8a50728-b09a-48a2-951a-793420470913))
-    (model "${KICAD6_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -3651,7 +3651,7 @@
       (net 20 "Board_0-Net-(C6-Pad1)") (pintype "passive") (tstamp ce5b66e8-b710-4452-b68c-9cd786041b99))
     (pad "2" smd roundrect locked (at 0.775 0 90) (size 0.9 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 17 "Board_0-GND") (pintype "passive") (tstamp ac02b2f8-c056-4302-8a70-922401ce745e))
-    (model "${KICAD6_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -3786,7 +3786,7 @@
       (net 10 "Board_0-/S_SW") (pinfunction "1") (pintype "passive") (tstamp 8c412f01-bba7-48e8-b847-df07ecccd1d3))
     (pad "2" smd roundrect locked (at 1.25 0) (size 1.3 2.54) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.2)
       (net 21 "Board_0-Net-(C7-Pad1)") (pinfunction "2") (pintype "passive") (tstamp b8e16f60-cf7a-442c-9536-5f2af8ffcced))
-    (model "${KICAD6_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_1008_2520Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_1008_2520Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -3830,7 +3830,7 @@
       (net 34 "Board_1-/RET") (pinfunction "1") (pintype "passive") (tstamp e6e18041-6501-4e56-87e0-7a87f405ee39))
     (pad "2" smd roundrect (at 1.25 0 270) (size 1.3 2.54) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.2)
       (net 35 "Board_1-GND") (pinfunction "2") (pintype "passive") (tstamp c8272a46-58ed-4b4d-bccc-aa9ea9d868d4))
-    (model "${KICAD6_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_1008_2520Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_1008_2520Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -3951,7 +3951,7 @@
       (net 39 "Board_2-GND") (pinfunction "A1") (pintype "passive") (tstamp f5776bce-e1eb-4cb4-b464-ff8885c8550b))
     (pad "2" smd rect (at 0.42 0 270) (size 0.36 0.25) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 37 "Board_2-/OUT") (pinfunction "A2") (pintype "passive") (tstamp bc4f4a32-cb38-463f-bcfd-349320eb213c))
-    (model "${KICAD6_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -4071,7 +4071,7 @@
       (net 4 "Board_0-/N_IN") (pintype "passive") (tstamp d012688b-7a14-45be-8853-ccc0dc10dc71))
     (pad "2" smd roundrect (at 0.825 0 180) (size 0.8 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 17 "Board_0-GND") (pintype "passive") (tstamp 880d94e0-447e-413a-a558-cee4b897ff70))
-    (model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -4116,7 +4116,7 @@
       (net 18 "Board_0-N_BIAS") (pintype "passive") (tstamp 473c668c-5f7b-4cf5-8012-906483dc5dc1))
     (pad "2" smd roundrect (at 0.7875 0) (size 0.875 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 23 "Board_0-Net-(FB1-Pad2)") (pintype "passive") (tstamp 1a3b3ac1-1149-4af0-88a5-7f64e33c4898))
-    (model "${KICAD6_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0603_1608Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0603_1608Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -4207,7 +4207,7 @@
       (net 38 "Board_2-/RET") (pinfunction "1") (pintype "passive") (tstamp e5569d81-80f9-4e34-84b9-1bbc2598bb55))
     (pad "2" smd roundrect (at 1.25 0 270) (size 1.3 2.54) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.2)
       (net 39 "Board_2-GND") (pinfunction "2") (pintype "passive") (tstamp b2cc1ff0-1398-4ee6-b0cc-c3393591263f))
-    (model "${KICAD6_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_1008_2520Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_1008_2520Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -4297,7 +4297,7 @@
       (net 8 "Board_0-/RJ_SHIELD") (pintype "passive") (tstamp 7e4ade4d-f930-4ad3-894b-4ea6a9806a26))
     (pad "2" smd roundrect (at 0.775 0 90) (size 0.9 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 17 "Board_0-GND") (pintype "passive") (tstamp 63800a5c-5070-4e17-84b3-b1e9d7317ddc))
-    (model "${KICAD6_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -4441,7 +4441,7 @@
       (net 10 "Board_0-/S_SW") (pintype "passive") (tstamp 15ac6ca2-8d6d-4f7f-8d3b-a3e2b642d350))
     (pad "2" smd roundrect locked (at 0.775 0 90) (size 0.9 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 11 "Board_0-/S_SW_DCB") (pintype "passive") (tstamp 89c18b9c-1cb9-45ef-bf7e-879d882b206b))
-    (model "${KICAD6_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -4775,7 +4775,7 @@
       (net 22 "Board_0-Net-(C8-Pad1)") (pintype "passive") (tstamp d4286bc5-3f3a-4659-80b9-42b41fa62ce8))
     (pad "2" smd roundrect (at 0.9125 0) (size 0.975 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 28 "Board_0-W_BIAS") (pintype "passive") (tstamp 8c21236c-b177-4669-8716-36f516ca4a7d))
-    (model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -5049,7 +5049,7 @@
       (net 7 "Board_0-/RF_OUT") (pintype "passive") (tstamp cf686d81-9f88-4310-8cca-09c4155d1a81))
     (pad "2" smd roundrect (at 0.775 0 45) (size 0.9 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 17 "Board_0-GND") (pintype "passive") (tstamp a7e4ce5c-98fb-48d0-9ff3-cdec8a457bcf))
-    (model "${KICAD6_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -5138,7 +5138,7 @@
       (net 17 "Board_0-GND") (pinfunction "A1") (pintype "passive") (tstamp 985f5194-1b57-4092-b8f6-62a770dc78a2))
     (pad "2" smd rect (at 0.42 0 270) (size 0.36 0.25) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 30 "Board_0-/OUT") (pinfunction "A2") (pintype "passive") (tstamp 46161f90-8a1f-4d93-be4c-4ff9c886733f))
-    (model "${KICAD6_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -5243,7 +5243,7 @@
       (net 14 "Board_0-/W_SW") (pinfunction "1") (pintype "passive") (tstamp dcb51297-96c0-4764-912c-f4aa272cbcca))
     (pad "2" smd roundrect locked (at 1.25 0 270) (size 1.3 2.54) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.2)
       (net 22 "Board_0-Net-(C8-Pad1)") (pinfunction "2") (pintype "passive") (tstamp 96374473-4362-411d-b4dc-bccaa7bf9f33))
-    (model "${KICAD6_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_1008_2520Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_1008_2520Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -5384,7 +5384,7 @@
       (net 38 "Board_2-/RET") (pinfunction "K") (pintype "passive") (tstamp 81e58ba0-76d2-408f-bf64-8a0f14ef0305))
     (pad "2" smd rect (at 0.7 0 180) (size 0.6 0.7) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 37 "Board_2-/OUT") (pinfunction "A") (pintype "passive") (tstamp 9c879bff-3c3c-49e5-a790-4cef3c8359ed))
-    (model "${KICAD6_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-523.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-523.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -5586,7 +5586,7 @@
       (net 19 "Board_0-Net-(C5-Pad1)") (pintype "passive") (tstamp ad5d15be-ae28-4e5f-924a-e7113f09b336))
     (pad "2" smd roundrect (at 0.9125 0) (size 0.975 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 18 "Board_0-N_BIAS") (pintype "passive") (tstamp d33c5df5-b20b-4d7e-94bb-ebafd74441c3))
-    (model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -5765,7 +5765,7 @@
       (net 42 "Board_3-/RET") (pinfunction "1") (pintype "passive") (tstamp 8f3856d2-b264-400f-860a-d724318e810d))
     (pad "2" smd roundrect (at 1.25 0 270) (size 1.3 2.54) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.2)
       (net 43 "Board_3-GND") (pinfunction "2") (pintype "passive") (tstamp 54b52c15-2a18-4602-86a9-33769fa1672c))
-    (model "${KICAD6_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_1008_2520Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_1008_2520Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -5824,7 +5824,7 @@
       (net 17 "Board_0-GND") (pinfunction "A1") (pintype "passive") (tstamp d3beebe0-c3be-42e7-b903-8d54a7dd6e53))
     (pad "2" smd rect (at 0.42 0 270) (size 0.36 0.25) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 29 "Board_0-/ANT") (pinfunction "A2") (pintype "passive") (tstamp e0f4bf2d-eefa-4caf-a9fd-1efc28d1ee34))
-    (model "${KICAD6_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -5913,7 +5913,7 @@
       (net 39 "Board_2-GND") (pinfunction "A1") (pintype "passive") (tstamp b506372a-7530-4ce8-983b-deffb01a64e4))
     (pad "2" smd rect (at 0.42 0 270) (size 0.36 0.25) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 36 "Board_2-/ANT") (pinfunction "A2") (pintype "passive") (tstamp 52340348-0533-4289-8d83-33a33df471c8))
-    (model "${KICAD6_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -6002,7 +6002,7 @@
       (net 43 "Board_3-GND") (pinfunction "A1") (pintype "passive") (tstamp 73d6f44c-865f-43c1-aa9e-ffde11f078d5))
     (pad "2" smd rect (at 0.42 0 270) (size 0.36 0.25) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 40 "Board_3-/ANT") (pinfunction "A2") (pintype "passive") (tstamp 6159ac80-8c81-48b7-b00e-937122b1773c))
-    (model "${KICAD6_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -6077,7 +6077,7 @@
       (net 8 "Board_0-/RJ_SHIELD") (pintype "passive") (tstamp 94a13df2-3769-436a-b0de-767acbdcaaeb))
     (pad "2" smd roundrect (at 0.825 0 90) (size 0.8 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 17 "Board_0-GND") (pintype "passive") (tstamp 529fff1f-db37-4ef0-8786-6c10d525699f))
-    (model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -6137,7 +6137,7 @@
       (net 14 "Board_0-/W_SW") (pintype "passive") (tstamp 14891ca4-c283-4a64-98dc-86c5d6e033a0))
     (pad "2" smd roundrect locked (at 0.775 0) (size 0.9 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 15 "Board_0-/W_SW_DCB") (pintype "passive") (tstamp 362755ad-ea41-482e-bb23-627c6eb15a40))
-    (model "${KICAD6_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -6234,7 +6234,7 @@
       (net 4 "Board_0-/N_IN") (pinfunction "K") (pintype "passive") (tstamp 11a85d83-ca23-4a66-9a7a-3b010acc3da7))
     (pad "2" smd rect locked (at 0.7 0 90) (size 0.6 0.7) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 5 "Board_0-/N_SW") (pinfunction "A") (pintype "passive") (tstamp f178515b-b448-485d-b4f3-17f976e8a7a0))
-    (model "${KICAD6_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-523.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-523.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -6360,7 +6360,7 @@
       (net 31 "Board_0-/RET") (pinfunction "K") (pintype "passive") (tstamp b36baf84-1cea-4352-ad02-0db2036436d2))
     (pad "2" smd rect (at 0.7 0 180) (size 0.6 0.7) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 30 "Board_0-/OUT") (pinfunction "A") (pintype "passive") (tstamp 780c0a92-c5d9-47fa-82e0-eb5bcc55a62a))
-    (model "${KICAD6_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-523.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-523.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -6601,7 +6601,7 @@
       (net 35 "Board_1-GND") (pinfunction "A1") (pintype "passive") (tstamp c4ecb5ca-0ffa-4f7d-ab98-ccf74c427347))
     (pad "2" smd rect (at 0.42 0 270) (size 0.36 0.25) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 33 "Board_1-/OUT") (pinfunction "A2") (pintype "passive") (tstamp ae1ce493-b4a4-4db7-b4e5-f1af04d68f27))
-    (model "${KICAD6_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -6722,7 +6722,7 @@
       (net 43 "Board_3-GND") (pinfunction "A1") (pintype "passive") (tstamp 1ad48ebc-dabc-43dd-bb2f-f9d956dc7ae9))
     (pad "2" smd rect (at 0.42 0 270) (size 0.36 0.25) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 41 "Board_3-/OUT") (pinfunction "A2") (pintype "passive") (tstamp 436a3073-a1c5-471d-8a69-fe3e85ef8323))
-    (model "${KICAD6_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-923.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -7270,7 +7270,7 @@
       (net 36 "Board_2-/ANT") (pintype "passive") (tstamp d3664878-ce81-4230-b909-09dee5024175))
     (pad "2" smd roundrect (at 0.48 0) (size 0.56 0.62) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 38 "Board_2-/RET") (pintype "passive") (tstamp 357d4381-714a-4aae-aa1a-b6d69a3491ea))
-    (model "${KICAD6_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -7330,7 +7330,7 @@
       (net 2 "Board_0-/E_SW") (pinfunction "1") (pintype "passive") (tstamp b4d73ef7-d069-453b-a7bd-227eec81fabc))
     (pad "2" smd roundrect locked (at 1.25 0 90) (size 1.3 2.54) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.2)
       (net 20 "Board_0-Net-(C6-Pad1)") (pinfunction "2") (pintype "passive") (tstamp 3ac1108e-506a-4c75-b603-f9a6a39785e0))
-    (model "${KICAD6_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_1008_2520Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_1008_2520Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -7375,7 +7375,7 @@
       (net 13 "Board_0-/W_IN") (pintype "passive") (tstamp 754b5411-6980-4296-853f-191c0eb30474))
     (pad "2" smd roundrect (at 0.825 0 270) (size 0.8 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 17 "Board_0-GND") (pintype "passive") (tstamp 14ff9087-b8eb-4ee6-bbfe-2436601097d4))
-    (model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -7574,7 +7574,7 @@
       (net 29 "Board_0-/ANT") (pintype "passive") (tstamp fb63cb42-a20b-43be-b9bd-c84f6b613764))
     (pad "2" smd roundrect (at 0.48 0) (size 0.56 0.62) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 31 "Board_0-/RET") (pintype "passive") (tstamp 7b9d337a-e989-470b-9d9f-9d56f346e8b1))
-    (model "${KICAD6_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -7634,7 +7634,7 @@
       (net 2 "Board_0-/E_SW") (pintype "passive") (tstamp 05499e26-93dd-42aa-90e2-fbaa7c4c234f))
     (pad "2" smd roundrect locked (at 0.775 0 180) (size 0.9 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 3 "Board_0-/E_SW_DCB") (pintype "passive") (tstamp f12d2856-5cdd-423a-969e-209ea0a827b0))
-    (model "${KICAD6_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -7951,7 +7951,7 @@
       (net 19 "Board_0-Net-(C5-Pad1)") (pintype "passive") (tstamp f5eefedd-0db6-4b1a-9794-8335a9efcb3e))
     (pad "2" smd roundrect locked (at 0.775 0 180) (size 0.9 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 17 "Board_0-GND") (pintype "passive") (tstamp 320090ba-4f6a-4f98-be3a-019d4a87b84a))
-    (model "${KICAD6_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -8071,7 +8071,7 @@
       (net 22 "Board_0-Net-(C8-Pad1)") (pintype "passive") (tstamp 4bfc6338-2b8a-4c65-a6d6-dce3629de4d6))
     (pad "2" smd roundrect locked (at 0.775 0 270) (size 0.9 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 17 "Board_0-GND") (pintype "passive") (tstamp 4392324d-9081-4a90-a8f8-034039c26428))
-    (model "${KICAD6_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -8347,7 +8347,7 @@
       (net 42 "Board_3-/RET") (pinfunction "K") (pintype "passive") (tstamp a9584289-dcf1-45ad-b361-04b0ecbea7dc))
     (pad "2" smd rect (at 0.7 0 180) (size 0.6 0.7) (layers "F.Cu" "F.Paste" "F.Mask")
       (net 41 "Board_3-/OUT") (pinfunction "A") (pintype "passive") (tstamp 29c28e74-513e-4abb-bebe-ce4d6d156196))
-    (model "${KICAD6_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-523.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-523.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -8392,7 +8392,7 @@
       (net 1 "Board_0-/E_IN") (pintype "passive") (tstamp f4d5987b-377d-484f-83a0-d26e07453a42))
     (pad "2" smd roundrect (at 0.825 0 90) (size 0.8 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 17 "Board_0-GND") (pintype "passive") (tstamp 66b7ab9e-b2bf-4ee7-8912-f23a2d210480))
-    (model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -8529,7 +8529,7 @@
       (net 27 "Board_0-S_BIAS") (pintype "passive") (tstamp e6ce6c79-9170-4ea2-b9bd-87d942d1f8ee))
     (pad "2" smd roundrect (at 0.7875 0) (size 0.875 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 25 "Board_0-Net-(FB3-Pad2)") (pintype "passive") (tstamp 97353067-49c7-424b-b0c3-9e3cd462b0d3))
-    (model "${KICAD6_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0603_1608Metric.wrl"
+    (model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0603_1608Metric.step"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
