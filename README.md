@@ -13,3 +13,7 @@ The calculators and instrument tools that used to live here are in
 [ee-calcs](https://github.com/charlieh0tel/ee-calcs).  The derivations in
 `math/` stay here; their PDFs are published to
 [GitHub Pages](https://charlieh0tel.github.io/ee_stuff/).
+
+## Projects with their own repos
+
+- [trailer_ac_box](https://github.com/charlieh0tel/trailer_ac_box)
