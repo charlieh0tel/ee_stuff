@@ -1589,7 +1589,7 @@
 			(thermal_bridge_angle 45)
 			(uuid "fbc6ad84-cc61-4b12-9e62-d34c16b50870")
 		)
-		(model "${CH_KICAD}/3dmodels/m20-7812045.stp"
+		(model "${CH_KICAD}/3dmodels/ch.3dshapes/m20-7812045.stp"
 			(offset
 				(xyz -24.13 0 0)
 			)
@@ -12487,7 +12487,7 @@
 			(pintype "passive")
 			(uuid "884bc099-046c-4bf1-bde9-698df5298c61")
 		)
-		(model "${CH_KICAD}/3dmodels/SMA_Molex_73391-0070_Vertical.stp"
+		(model "${CH_KICAD}/3dmodels/ch.3dshapes/SMA_Molex_73391-0070_Vertical.stp"
 			(offset
 				(xyz 0 0 0)
 			)
