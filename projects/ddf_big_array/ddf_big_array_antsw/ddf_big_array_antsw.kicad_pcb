@@ -1575,7 +1575,7 @@
 			(uuid "ee27d19c-8dca-4ac8-a760-6dfd54d28071")
 		)
 		(embedded_fonts no)
-		(model "/home/ch/src/ee_stuff/kicad/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
+		(model "${CH_KICAD}/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
 			(offset
 				(xyz -13.5 0 6.3)
 			)
@@ -5283,7 +5283,7 @@
 			(uuid "e21aa84b-970e-47cf-b64f-3b55ee0e1b51")
 		)
 		(embedded_fonts no)
-		(model "/home/ch/src/ee_stuff/kicad/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
+		(model "${CH_KICAD}/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
 			(offset
 				(xyz -13.5 0 6.3)
 			)
@@ -6132,7 +6132,7 @@
 			(uuid "965308c8-e014-459a-b9db-b8493a601c62")
 		)
 		(embedded_fonts no)
-		(model "/home/ch/src/ee_stuff/kicad/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
+		(model "${CH_KICAD}/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
 			(offset
 				(xyz -13.5 0 6.3)
 			)
@@ -6518,7 +6518,7 @@
 			(uuid "d57dcfee-5058-4fc2-a68b-05f9a48f685b")
 		)
 		(embedded_fonts no)
-		(model "/home/ch/src/ee_stuff/kicad/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
+		(model "${CH_KICAD}/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
 			(offset
 				(xyz -13.5 0 6.3)
 			)
@@ -7542,7 +7542,7 @@
 			(uuid "894ba04f-9639-4d49-97cb-4b6b02e7b4ac")
 		)
 		(embedded_fonts no)
-		(model "/home/ch/src/ee_stuff/kicad/3dmodels/OnSemi_SMDA05CDR2G.stp"
+		(model "${CH_KICAD}/3dmodels/OnSemi_SMDA05CDR2G.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9240,7 +9240,7 @@
 			(uuid "e615f7aa-337e-474d-9615-2ad82b1c44ca")
 		)
 		(embedded_fonts no)
-		(model "/home/ch/src/ee_stuff/kicad/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
+		(model "${CH_KICAD}/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
 			(offset
 				(xyz -13.5 0 6.3)
 			)
