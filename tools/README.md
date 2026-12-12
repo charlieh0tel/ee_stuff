@@ -1,3 +1,3 @@
 # Moved
 
-The instrument tools moved to [ee-calcs](https://github.com/charlieh0tel/ee-calcs/tree/main/tools), with its history.
+The instrument tool moved to [ee-instruments: keysight_mso_serial](https://github.com/charlieh0tel/ee-instruments/blob/main/src/ee_instruments/keysight_mso_serial.py).
