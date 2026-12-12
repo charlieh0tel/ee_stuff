@@ -29,11 +29,11 @@ diode_not_squarelaw_qex.pdf: diode_not_squarelaw_qex.tex regimes_figure.pdf
 	$(COMPILER) $(FLAGS) diode_not_squarelaw_qex.tex
 
 lint: make_regimes_figure.py
-	uv run ruff check make_regimes_figure.py
-	uv run ruff format --check make_regimes_figure.py
+	uvx ruff check make_regimes_figure.py
+	uvx ruff format --check make_regimes_figure.py
 
 format: make_regimes_figure.py
-	uv run ruff format make_regimes_figure.py
+	uvx ruff format make_regimes_figure.py
 
 clean:
 	rm -f *.aux *.log *.out *.fls *.fdb_latexmk *.synctex.gz
