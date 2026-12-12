@@ -17570,7 +17570,7 @@
 			(uuid "69cd4c74-970e-4e4d-8ca5-8022d41e3346")
 		)
 		(embedded_fonts no)
-		(model "/home/ch/src/ee_stuff/kicad/3dmodels/m20-7812045.stp"
+		(model "${CH_KICAD}/3dmodels/m20-7812045.stp"
 			(offset
 				(xyz 1.25 0 0.5)
 			)

@@ -741,7 +741,7 @@
       (net 35 "Board_1-GND") (pinfunction "Ext") (pintype "passive") (tstamp b5555fd5-58a2-45cf-933e-ad3e682b57ed))
     (pad "2" thru_hole circle locked (at 2.54 -2.54) (size 2.25 2.25) (drill 1.5) (layers *.Cu *.Mask)
       (net 35 "Board_1-GND") (pinfunction "Ext") (pintype "passive") (tstamp bbafbf97-2ca0-43a7-8b2c-074bed245bc9))
-    (model "/home/ch/src/ee_stuff/kicad/3dmodels/SMA_Molex_73391-0070_Vertical.stp"
+    (model "${CH_KICAD}/3dmodels/SMA_Molex_73391-0070_Vertical.stp"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -1101,7 +1101,7 @@
       (net 17 "Board_0-GND") (pinfunction "Ext") (pintype "passive") (tstamp c241c652-c35f-4701-94ad-a6100be927fd))
     (pad "2" thru_hole circle locked (at -2.54 -2.54) (size 2.25 2.25) (drill 1.5) (layers *.Cu *.Mask)
       (net 17 "Board_0-GND") (pinfunction "Ext") (pintype "passive") (tstamp c85ef790-7bde-464c-8cf2-1f387f0eb910))
-    (model "/home/ch/src/ee_stuff/kicad/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
+    (model "${CH_KICAD}/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
       (offset (xyz -13.5 0 6.3))
       (scale (xyz 1 1 1))
       (rotate (xyz -90 0 0))
@@ -2771,7 +2771,7 @@
       (net 17 "Board_0-GND") (pinfunction "Ext") (pintype "passive") (tstamp 773a22ae-c653-4f8d-930e-4149eabde637))
     (pad "2" thru_hole circle locked (at -2.54 2.54 90) (size 2.25 2.25) (drill 1.5) (layers *.Cu *.Mask)
       (net 17 "Board_0-GND") (pinfunction "Ext") (pintype "passive") (tstamp 9ae7e107-47c3-4f43-acc6-d14899796c06))
-    (model "/home/ch/src/ee_stuff/kicad/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
+    (model "${CH_KICAD}/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
       (offset (xyz -13.5 0 6.3))
       (scale (xyz 1 1 1))
       (rotate (xyz -90 0 0))
@@ -3073,7 +3073,7 @@
       (net 17 "Board_0-GND") (pinfunction "Ext") (pintype "passive") (tstamp 8a7f232f-ace6-406f-b920-9b02082b4d0d))
     (pad "2" thru_hole circle locked (at -2.54 2.54 180) (size 2.25 2.25) (drill 1.5) (layers *.Cu *.Mask)
       (net 17 "Board_0-GND") (pinfunction "Ext") (pintype "passive") (tstamp f882fe15-e202-4444-a6f6-575412f1c9a6))
-    (model "/home/ch/src/ee_stuff/kicad/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
+    (model "${CH_KICAD}/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
       (offset (xyz -13.5 0 6.3))
       (scale (xyz 1 1 1))
       (rotate (xyz -90 0 0))
@@ -3457,7 +3457,7 @@
       (net 43 "Board_3-GND") (pinfunction "Ext") (pintype "passive") (tstamp bf52a29a-e24c-4f96-a1ab-3bbed741ffea))
     (pad "2" thru_hole circle locked (at 2.54 2.54) (size 2.25 2.25) (drill 1.5) (layers *.Cu *.Mask)
       (net 43 "Board_3-GND") (pinfunction "Ext") (pintype "passive") (tstamp d1cb1fea-05a2-4b69-a57f-403456a054c8))
-    (model "/home/ch/src/ee_stuff/kicad/3dmodels/SMA_Molex_73391-0070_Vertical.stp"
+    (model "${CH_KICAD}/3dmodels/SMA_Molex_73391-0070_Vertical.stp"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -4349,7 +4349,7 @@
       (net 17 "Board_0-GND") (pinfunction "Ext") (pintype "passive") (tstamp ea1e34af-c5a0-403d-acd8-e2bfb0aa4a62))
     (pad "2" thru_hole circle locked (at -2.54 2.54) (size 2.25 2.25) (drill 1.5) (layers *.Cu *.Mask)
       (net 17 "Board_0-GND") (pinfunction "Ext") (pintype "passive") (tstamp fb3a2119-2899-46b9-baae-28226f86ca0a))
-    (model "/home/ch/src/ee_stuff/kicad/3dmodels/SMA_Molex_73391-0070_Vertical.stp"
+    (model "${CH_KICAD}/3dmodels/SMA_Molex_73391-0070_Vertical.stp"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -4700,7 +4700,7 @@
       (net 17 "Board_0-GND") (pinfunction "Ext") (pintype "passive") (tstamp 9325ef7e-3998-4a98-843a-4004f259ce47))
     (pad "2" thru_hole circle locked (at -2.54 -2.54 180) (size 2.25 2.25) (drill 1.5) (layers *.Cu *.Mask)
       (net 17 "Board_0-GND") (pinfunction "Ext") (pintype "passive") (tstamp fab822c1-fcb4-4f84-8f00-4b940c433cf2))
-    (model "/home/ch/src/ee_stuff/kicad/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
+    (model "${CH_KICAD}/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
       (offset (xyz -13.5 0 6.3))
       (scale (xyz 1 1 1))
       (rotate (xyz -90 0 0))
@@ -5496,7 +5496,7 @@
       (net 39 "Board_2-GND") (pinfunction "Ext") (pintype "passive") (tstamp ba04b2f7-3095-4261-ac9b-23726111dd8e))
     (pad "2" thru_hole circle locked (at 2.54 2.54) (size 2.25 2.25) (drill 1.5) (layers *.Cu *.Mask)
       (net 39 "Board_2-GND") (pinfunction "Ext") (pintype "passive") (tstamp ca878334-b6fd-41fd-9eb9-4fc7de5ba635))
-    (model "/home/ch/src/ee_stuff/kicad/3dmodels/SMA_Molex_73391-0070_Vertical.stp"
+    (model "${CH_KICAD}/3dmodels/SMA_Molex_73391-0070_Vertical.stp"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
@@ -6872,7 +6872,7 @@
       (net 17 "Board_0-GND") (pinfunction "Ext") (pintype "passive") (tstamp bf1f6226-2275-4b86-9c1d-d63e3a6430dd))
     (pad "2" thru_hole circle locked (at 2.54 -2.54 270) (size 2.25 2.25) (drill 1.5) (layers *.Cu *.Mask)
       (net 17 "Board_0-GND") (pinfunction "Ext") (pintype "passive") (tstamp fd050c79-bed7-4987-a57a-77020a3e1a94))
-    (model "/home/ch/src/ee_stuff/kicad/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
+    (model "${CH_KICAD}/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
       (offset (xyz -13.5 0 6.3))
       (scale (xyz 1 1 1))
       (rotate (xyz -90 0 0))
@@ -7041,7 +7041,7 @@
       (net 35 "Board_1-GND") (pinfunction "Ext") (pintype "passive") (tstamp 9d241524-4f3d-403f-922c-c9ba77ea6dbe))
     (pad "2" thru_hole circle locked (at -2.54 -2.54 180) (size 2.25 2.25) (drill 1.5) (layers *.Cu *.Mask)
       (net 35 "Board_1-GND") (pinfunction "Ext") (pintype "passive") (tstamp b1e850bc-5b6a-4eb2-9c2f-3f1342925223))
-    (model "/home/ch/src/ee_stuff/kicad/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
+    (model "${CH_KICAD}/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
       (offset (xyz -13.5 0 6.3))
       (scale (xyz 1 1 1))
       (rotate (xyz -90 0 0))
@@ -7225,7 +7225,7 @@
       (net 17 "Board_0-GND") (pinfunction "Ext") (pintype "passive") (tstamp 6755f669-82b7-4ff1-bfd2-0c84dbe58282))
     (pad "2" thru_hole circle (at -2.54 -2.54 180) (size 2.25 2.25) (drill 1.5) (layers *.Cu *.Mask)
       (net 17 "Board_0-GND") (pinfunction "Ext") (pintype "passive") (tstamp 9b2c3896-c54b-4cf2-8fa5-0036fca2d447))
-    (model "/home/ch/src/ee_stuff/kicad/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
+    (model "${CH_KICAD}/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
       (offset (xyz -13.5 0 6.3))
       (scale (xyz 1 1 1))
       (rotate (xyz -90 0 0))
@@ -7891,7 +7891,7 @@
       (net 39 "Board_2-GND") (pinfunction "Ext") (pintype "passive") (tstamp 4369dc8b-e248-4152-93d2-b665ee220ede))
     (pad "2" thru_hole circle locked (at -2.54 2.54 180) (size 2.25 2.25) (drill 1.5) (layers *.Cu *.Mask)
       (net 39 "Board_2-GND") (pinfunction "Ext") (pintype "passive") (tstamp 85a5c7bc-431c-4bd5-8174-e44ab1f56c38))
-    (model "/home/ch/src/ee_stuff/kicad/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
+    (model "${CH_KICAD}/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
       (offset (xyz -13.5 0 6.3))
       (scale (xyz 1 1 1))
       (rotate (xyz -90 0 0))
@@ -8469,7 +8469,7 @@
       (net 43 "Board_3-GND") (pinfunction "Ext") (pintype "passive") (tstamp 9bb5793e-9656-4b7f-83d8-8e7a78aeb568))
     (pad "2" thru_hole circle locked (at 2.54 -2.54 180) (size 2.25 2.25) (drill 1.5) (layers *.Cu *.Mask)
       (net 43 "Board_3-GND") (pinfunction "Ext") (pintype "passive") (tstamp 9c993241-b300-4c08-8fb5-2c70bdcba2ee))
-    (model "/home/ch/src/ee_stuff/kicad/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
+    (model "${CH_KICAD}/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
       (offset (xyz -13.5 0 6.3))
       (scale (xyz 1 1 1))
       (rotate (xyz -90 0 0))
@@ -8604,7 +8604,7 @@
       (net 17 "Board_0-GND") (pinfunction "B2") (pintype "passive") (tstamp 8915ab38-0590-446e-aaa6-be99167d8873))
     (pad "8" smd roundrect (at 2.575 -1.905 180) (size 1.75 0.6) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 17 "Board_0-GND") (pinfunction "A2") (pintype "passive") (tstamp 81cea36f-374e-495b-8b76-6e2c7f3900a5))
-    (model "/home/ch/src/ee_stuff/kicad/3dmodels/OnSemi_SMDA05CDR2G.stp"
+    (model "${CH_KICAD}/3dmodels/OnSemi_SMDA05CDR2G.stp"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))

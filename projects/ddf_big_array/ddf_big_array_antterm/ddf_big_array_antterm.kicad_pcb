@@ -213,7 +213,7 @@
       (net 4 "GND") (pinfunction "Ext") (pintype "passive") (tstamp 57e99aa8-bbbf-4d2f-a6b6-388a6619365c))
     (pad "2" thru_hole circle locked (at 2.54 -2.54 180) (size 2.25 2.25) (drill 1.5) (layers *.Cu *.Mask)
       (net 4 "GND") (pinfunction "Ext") (pintype "passive") (tstamp d7604f6f-4d3e-400c-99ea-602a1f32571c))
-    (model "/home/ch/src/ee_stuff/kicad/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
+    (model "${CH_KICAD}/3dmodels/SMA_Molex_73251-2000_Horizontal.stp"
       (offset (xyz -13.5 0 6.3))
       (scale (xyz 1 1 1))
       (rotate (xyz -90 0 0))
@@ -425,7 +425,7 @@
       (net 4 "GND") (pinfunction "Ext") (pintype "passive") (tstamp a5e6f7cb-0a81-4357-a11f-231d23300342))
     (pad "2" thru_hole circle locked (at -2.54 2.54) (size 2.25 2.25) (drill 1.5) (layers *.Cu *.Mask)
       (net 4 "GND") (pinfunction "Ext") (pintype "passive") (tstamp dc628a9d-67e8-4a03-b99f-8cc7a42af6ef))
-    (model "/home/ch/src/ee_stuff/kicad/3dmodels/SMA_Molex_73391-0070_Vertical.stp"
+    (model "${CH_KICAD}/3dmodels/SMA_Molex_73391-0070_Vertical.stp"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
       (rotate (xyz 0 0 0))
