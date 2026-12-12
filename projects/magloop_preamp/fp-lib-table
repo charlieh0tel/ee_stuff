@@ -1,4 +1,0 @@
-(fp_lib_table
-  (version 7)
-  (lib (name "magloop_preamp")(type "KiCad")(uri "${KIPRJMOD}/magloop_preamp.pretty")(options "")(descr ""))
-)
